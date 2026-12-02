@@ -67,7 +67,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         }
     }
 
-    // Program 1: Exam Score Statistics (Dynamic 1D)
+    // Program 1
     public static void runProgram1(Scanner scanner) {
         System.out.println("\n--- PROGRAM 1: EXAM SCORE STATISTICS ---");
         int numStudents = readInt(scanner, "Enter number of students (1-100): ", 1, 100);
@@ -108,7 +108,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
-    // Program 2: Store Stock Reorder Report (Dynamic 1D)
+    // Program 2
     public static void runProgram2(Scanner scanner) {
         System.out.println("\n--- PROGRAM 2: STORE STOCK REORDER REPORT ---");
         int numProducts = readInt(scanner, "Enter number of products (1-50): ", 1, 50);
@@ -159,7 +159,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println("Total Suggested Order Units:  " + totalSuggestedOrder);
     }
 
-    // Program 3: Branch Sales Matrix (Dynamic 2D)
+    // Program 3
     public static void runProgram3(Scanner scanner) {
         System.out.println("\n--- PROGRAM 3: BRANCH SALES MATRIX ---");
         int numBranches = readInt(scanner, "Enter number of branches (1-20): ", 1, 20);
@@ -226,7 +226,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
-    // Program 4: Classroom Seat Booking (Dynamic 2D)
+    // Program 4
     public static void runProgram4(Scanner scanner) {
         System.out.println("\n--- PROGRAM 4: CLASSROOM SEAT BOOKING ---");
         int rows = readInt(scanner, "Enter number of rows (1-20): ", 1, 20);
@@ -294,7 +294,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         }
     }
 
-    // Program 5: Temperature Monitoring (Dynamic 2D)
+    // Program 5
     public static void runProgram5(Scanner scanner) {
         System.out.println("\n--- PROGRAM 5: TEMPERATURE MONITORING ---");
         int numSensors = readInt(scanner, "Enter number of sensors (1-20): ", 1, 20);
@@ -349,7 +349,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
-    // Program 6: Shopping Cart & Checkout (Dynamic 1D)
+    // Program 6
     public static void runProgram6(Scanner scanner) {
         System.out.println("\n--- PROGRAM 6: SHOPPING CART AND CHECKOUT ---");
         int numItems = readInt(scanner, "Enter number of store products to set up (1-50): ", 1, 50);
@@ -462,7 +462,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println("Subtotal: PHP " + total);
     }
 
-    // Program 7: Warehouse Stock Transfers (Dynamic 1D & 2D)
+    // Program 7
     public static void runProgram7(Scanner scanner) {
         System.out.println("\n--- PROGRAM 7: WAREHOUSE STOCK TRANSFERS ---");
         int numWarehouses = readInt(scanner, "Enter number of warehouses (2-20): ", 2, 20);
@@ -567,7 +567,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
-    // Program 8: Student Performance Analyzer (Dynamic 1D & 2D)
+    // Program 8
     public static void runProgram8(Scanner scanner) {
         System.out.println("\n--- PROGRAM 8: STUDENT PERFORMANCE ANALYZER ---");
         int n = readInt(scanner, "Enter number of students (2-50): ", 2, 50);
@@ -657,7 +657,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
-    // Program 9: Consecutive Theater Reservations (Dynamic 2D)
+    // Program 9
     public static void runProgram9(Scanner scanner) {
         System.out.println("\n--- PROGRAM 9: CONSECUTIVE THEATER RESERVATIONS ---");
         int rows = readInt(scanner, "Enter number of theater rows (1-30): ", 1, 30);
@@ -764,7 +764,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println("Total Available Seats Remaining: " + avail + " / " + (rows * cols));
     }
 
-    // Program 10: Weekly Inventory and Lost Sales (Dynamic 1D & 2D)
+    // Program 10
     public static void runProgram10(Scanner scanner) {
         System.out.println("\n--- PROGRAM 10: WEEKLY INVENTORY AND LOST SALES ---");
         int numProducts = readInt(scanner, "Enter number of products (1-30): ", 1, 30);
