@@ -5,9 +5,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         while (true) {
-            System.out.println("\n==================================================");
             System.out.println("        COMPREHENSIVE 1D & 2D ARRAY SUITE        ");
-            System.out.println("==================================================");
             System.out.println(" 1. Program 1: Exam Score Statistics (1D)");
             System.out.println(" 2. Program 2: Product Reorder Checker (1D)");
             System.out.println(" 3. Program 3: Branch Sales Matrix (2D)");
@@ -58,6 +56,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         }
     }
 
+//Program1
     public static void runProgram1(Scanner scanner) {
         System.out.println("\n--- PROGRAM 1: EXAM SCORE STATISTICS ---");
         int numStudents = readInt(scanner, "Enter number of students (1-50): ", 1, 50);
@@ -98,6 +97,8 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
+
+//Program 2
     public static void runProgram2(Scanner scanner) {
         System.out.println("\n--- PROGRAM 2: PRODUCT REORDER CHECKER ---");
         String[] names = {"Notebook", "Pen", "Folder", "USB"};
@@ -130,6 +131,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println("Total Suggested Order: " + totalSuggestedOrder + " units");
     }
 
+//Program 3
     public static void runProgram3(Scanner scanner) {
         System.out.println("\n--- PROGRAM 3: BRANCH SALES MATRIX ---");
         int[][] sales = new int[3][5];
@@ -182,6 +184,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
+//Program 4    
     public static void runProgram4(Scanner scanner) {
         System.out.println("\n--- PROGRAM 4: CLASSROOM SEAT BOOKING ---");
         int[][] seats = new int[4][5];
@@ -239,6 +242,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         }
     }
 
+//Program 5
     public static void runProgram5(Scanner scanner) {
         System.out.println("\n--- PROGRAM 5: TEMPERATURE MONITORING ---");
         int[][] temps = new int[3][4];
@@ -290,6 +294,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
+//Program 6
     public static void runProgram6(Scanner scanner) {
         System.out.println("\n--- PROGRAM 6: SHOPPING CART AND CHECKOUT ---");
         String[] names = {"USB", "Notebook", "Pen", "Folder"};
@@ -393,6 +398,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println("Subtotal: PHP " + total);
     }
 
+//Program 7
     public static void runProgram7(Scanner scanner) {
         System.out.println("\n--- PROGRAM 7: WAREHOUSE STOCK TRANSFERS ---");
         int[][] stock = {
@@ -485,6 +491,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
+//Program 8
     public static void runProgram8(Scanner scanner) {
         System.out.println("\n--- PROGRAM 8: STUDENT PERFORMANCE ANALYZER ---");
         int n = readInt(scanner, "Enter number of students (2-10): ", 2, 10);
@@ -566,6 +573,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println();
     }
 
+//Program 9
     public static void runProgram9(Scanner scanner) {
         System.out.println("\n--- PROGRAM 9: CONSECUTIVE THEATER RESERVATIONS ---");
         int[][] seats = new int[5][8];
@@ -665,6 +673,7 @@ public class WEEK_14_F_ACTIVITY_1_Java_Array {
         System.out.println("Total Available Seats Remaining: " + avail + " / 40");
     }
 
+//Program 10
     public static void runProgram10(Scanner scanner) {
         System.out.println("\n--- PROGRAM 10: WEEKLY INVENTORY AND LOST SALES ---");
         String[] pNames = {"Product 1", "Product 2", "Product 3"};
